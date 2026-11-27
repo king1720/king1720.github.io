@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What OpenAI&rsquo;s protein design results actually show &mdash; Shayan Mousavi</title>
+<meta name="description" content="OpenAI says GPT-6 models design proteins with general reasoning and code. The benchmarks are striking in both directions. What the report supports, what it doesn't, and what you can test yourself.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="shell shell--read">
+
+  <header class="topbar">
+    <a class="mark" href="/">SHAYAN MOUSAVI<span>.</span></a>
+    <nav>
+      <a href="/writing/" aria-current="page">Writing</a>
+      <a href="/work/">Work</a>
+      <a href="/about/">About</a>
+    </nav>
+  </header>
+
+  <div class="article-head">
+    <h1>What OpenAI&rsquo;s protein design results actually show</h1>
+    <p class="meta">27 November 2026, 7 min read</p>
+  </div>
+
+  <article class="prose">
+
+    <p class="lede">OpenAI says its GPT-6 models can design proteins using general reasoning and code, with no specialised biology model doing the generating. The numbers are striking in both directions. Here is what the report supports, what it doesn&rsquo;t, and what you can test yourself this weekend.</p>
+
+    <h2>What it says, in plain language</h2>
+
+    <p>The vocabulary first, because the announcement assumes you have it.</p>
+
+    <p>A protein is a chain of amino acids that folds into a specific three-dimensional shape, and the shape decides what it does. A <em>binder</em> is a protein designed to stick to one particular spot on another protein. That is the mechanism behind a large share of modern medicine. A <em>minibinder</em> is a small one.</p>
+
+    <p>Designing a binder has traditionally been a relay race between specialised models. One generates a plausible 3D backbone. A second picks the amino acids that would fold into that backbone. A third predicts whether the chain will really fold that way. A fourth scores how tightly it would stick. RFdiffusion, ProteinMPNN, AlphaFold and ESMFold are the familiar runners.</p>
+
+    <p>OpenAI&rsquo;s claim is that a general model &mdash; trained to reason and write code, not trained to generate proteins &mdash; can run the generating leg of that relay on its own, by reasoning about geometry and writing code to build structures.</p>
+
+    <p>Here is what they measured, with the specialised model each result is compared against:</p>
+
+    <dl class="readout">
+      <div><dt>Docking, PoseBusters</dt><dd>93%<span class="vs">DiffDock-L: 50%</span></dd></div>
+      <div><dt>Motif scaffolding</dt><dd>43.7%<span class="vs">RFdiffusion: 27.8%</span></dd></div>
+      <div><dt>Fold from sequence, TM-score</dt><dd>0.38<span class="vs">ESMFold2: 0.93</span></dd></div>
+      <div><dt>Lab hit rate, new binders</dt><dd>10.9%<span class="vs">35 of 322 designs</span></dd></div>
+    </dl>
+
+    <p>They also sent designs to a real lab, through a partner called Onava. Against five targets, 35 of 322 new minibinders bound. When the model instead redesigned sequences for binder shapes that already existed, it did much better: 75 of 88 worked on one target, 26 of 42 on another, 8 of 59 on a third. On antibodies, 128 of 182 designs bound their target, and across five therapeutic antibodies, 179 of 272 redesigned fragments still bound what they were supposed to.</p>
+
+    <h3>What it does not say</h3>
+
+    <p>Three things, all of which OpenAI states in their own limitations section. That section is worth more than the headline.</p>
+
+    <p><strong>The campaign was not end to end.</strong> ProteinMPNN still designed sequences. ESMFold2, Boltz-2 and OpenDDE still filtered candidates before anything was synthesised. The general model did geometric construction and search; specialised models still wrote the sequences and picked which ones to make. &ldquo;Without specialised models&rdquo; describes the generation step, not the pipeline.</p>
+
+    <p><strong>Binding is not working.</strong> A design that sticks to its target has cleared the first gate of about six. Whether it sticks <em>only</em> there, whether it stays folded, whether it can be manufactured, whether it does anything useful in a cell, whether it is safe &mdash; none of that is tested here. A hit rate is the start of a drug program, not the end of one.</p>
+
+    <p><strong>Some of it may be memorisation.</strong> OpenAI flags this themselves. The benchmarks are built from the Protein Data Bank, which is public and has been public for a long time. A model that has read the answer is not solving the problem.</p>
+
+    <h2>What to be excited about, and what to hold loosely</h2>
+
+    <p>The docking result is the real one. Docking means predicting where and how a small molecule settles into a protein&rsquo;s pocket, and it is a workhorse task in drug discovery &mdash; teams run it constantly. A general model going from 50% to 93% against a specialised diffusion model is a large jump, and it held up on a second docking benchmark too.</p>
+
+    <p>The antibody numbers are also practical. Reformatting an antibody while keeping it functional is fiddly, routine work. Two thirds of redesigned fragments still binding is the kind of result that changes a workflow rather than a narrative.</p>
+
+    <p>And the shape of the capability is informative. Same model, same week: 93% on docking, and a TM-score of 0.38 on predicting a fold from a sequence where a specialised model gets 0.93. TM-score runs from 0 to 1 and measures how close a predicted shape is to the real one; above roughly 0.5 is where you can say you got the fold right. So this model is comfortably above the bar on one task and well below it on another. That gap is the most useful thing in the report, because it tells you which parts of this field general models absorb and which they don&rsquo;t.</p>
+
+    <p>Three things I&rsquo;d hold loosely.</p>
+
+    <p>The framing that general models are replacing specialised ones &mdash; see the pipeline point above. The motif scaffolding number, which sounds decisive at 43.7% against 27.8% but which OpenAI calls a preliminary analysis across 30 challenges; thirty is a small number and the uncertainty around that percentage is wide. And the 11% lab hit rate as evidence of anything comparative: in October, NVIDIA and the University of Washington reported 158 binders from 188 designs against a single target. Different target, different setup, not comparable &mdash; which is the point. Hit rates on unmatched targets cannot rank methods.</p>
+
+    <h2>Where this gets better</h2>
+
+    <p><strong>Folding is the gap, and it is not a tuning problem.</strong> Predicting a fold from a sequence needs a learned prior over physical reality, the kind you only get by training on a great many structures. Reasoning and code don&rsquo;t substitute for it. Either the general model acquires that prior, or it gets good at calling the tool that already has it. The second is more likely, less exciting as a headline, and more useful in practice.</p>
+
+    <p><strong>Evaluation needs to outrun contamination.</strong> Every benchmark here derives from the PDB. The field needs held-out sets built from structures deposited after model cutoffs, scored prospectively. Until that exists, every number carries an asterisk, including the good ones.</p>
+
+    <p><strong>The closed loop is the real prize.</strong> The impressive version of this isn&rsquo;t a better one-shot hit rate. It&rsquo;s a system that designs, gets lab results back, updates, and designs again. OpenAI&rsquo;s earlier work with Ginkgo Bioworks did exactly that for protein synthesis and cut production cost by 40% in three rounds. Point that architecture at binder design and the hit rate stops being the headline number.</p>
+
+    <p><strong>Someone should publish the misses.</strong> Nearly 89% of those designs didn&rsquo;t bind. Aggregation, misfolding and bad interface geometry are different failure modes with different fixes. The paper explaining why the failures failed will be more useful than the one counting the hits.</p>
+
+    <h2>What you can do with it today</h2>
+
+    <p>The protein design models are not available. They are described as internal or pre-released, with no API, no plugin and no waitlist. Onava is a lab partner, not an access route.</p>
+
+    <p>But the docking claim is reproducible, and that is the one worth reproducing, because GPT-6.2 is public. It runs through the regular API at $8 per million input tokens and $40 output for Astra, or $2 and $10 for Sol. And <a href="https://github.com/maabuu/posebusters">PoseBusters</a> &mdash; the benchmark they scored 93% on &mdash; is completely open: a Python package on GitHub, with 428 protein-ligand structures published on Zenodo.</p>
+
+    <p>So the experiment is four steps.</p>
+
+    <ol>
+      <li>Pull a sample of PoseBusters cases.</li>
+      <li>Prompt <code>gpt-6.2-astra</code> to predict where the small molecule binds.</li>
+      <li>Run the PoseBusters checks on what comes back. They are RDKit-based tests for whether a predicted pose is physically possible &mdash; no atoms overlapping, bond lengths and angles sane.</li>
+      <li>Compare against the published 93%.</li>
+    </ol>
+
+    <p>An afternoon, and about $20 in tokens. No wet lab and no biology background: it&rsquo;s a prompting and evaluation harness, which is ordinary AI engineering work.</p>
+
+    <p>The version worth doing is the one that filters to structures deposited after the model&rsquo;s training cutoff. If 93% holds on genuinely unseen complexes, the memorisation caveat shrinks and the result is stronger than OpenAI claimed for it. If it drops, you have found something the announcement didn&rsquo;t report.</p>
+
+    <p>Either outcome teaches you more in an afternoon than another week of reading takes about it.</p>
+
+    <hr style="border:none;border-top:1px solid var(--rule);margin:3rem 0 1.5rem">
+
+    <p class="meta">Source: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI, GPT-6 models demonstrate intrinsic protein design capabilities</a>. All figures and limitations quoted are from that report.</p>
+
+  </article>
+
+  <footer>
+    <span><a href="/writing/">All writing</a></span>
+    <ul>
+      <li><a href="https://github.com/shmouses">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/shayanmousavi-ai">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+</div>
+</body>
+</html>
