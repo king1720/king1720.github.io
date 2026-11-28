@@ -1,50 +1,50 @@
 # shmouses.github.io
 
-Personal site — writing on agentic AI systems, applied generative AI, and AI for scientific discovery.
+Personal site of Shayan Mousavi: AI engineering for scientific discovery, agentic systems, and writing on what AI results actually measure.
 
-Plain HTML and CSS, no build step. GitHub Pages serves it directly.
+Plain HTML, one stylesheet, one small script. No build step; GitHub Pages serves the files as they are.
 
 ## Structure
 
 ```
-index.html              home
-writing/index.html      article index
-writing/<slug>/         one folder per article
-work/index.html         projects
-about/index.html        bio
-assets/style.css        the only stylesheet
-.nojekyll               serve files as-is, skip Jekyll
+index.html                         home
+work/index.html                    systems and repositories, grouped by theme
+writing/index.html                 article index
+writing/<slug>/index.html          one folder per article
+about/index.html                   bio and career
+404.html                           not-found page
+assets/site.css                    the only stylesheet (tokens at the top)
+assets/site.js                     header state, mobile menu, the spectrum instrument
+assets/favicon.svg                 mark
+sitemap.xml, robots.txt
+.nojekyll                          serve files as-is, skip Jekyll
 ```
 
 ## Adding an article
 
-1. `mkdir writing/your-slug`
-2. Copy an existing article's `index.html` as a starting point.
-3. Write the body inside `<article class="prose">`.
-4. Add an `.entry` block to `writing/index.html` and to the home page list.
+1. `mkdir writing/your-slug` and copy `writing/openai-protein-design/index.html` into it.
+2. Change the title, description, canonical URL, JSON-LD and date in `<head>`.
+3. Write the body inside `<article class="prose">`. `.readout` is available for a grid of key numbers.
+4. Add a `.post` block to `writing/index.html`, replace the `.feature` card on the home page, and add the URL to `sitemap.xml`.
 
 ## Local preview
 
-```bash
-python3 -m http.server 8000
-```
+Any static server from the repo root, for example:
 
-Then open http://localhost:8000.
+```bash
+npx serve .
+```
 
 ## Design notes
 
-Built around instrumentation. A cool paper rather than warm cream, an ink that
-keeps a blue hue, and a cobalt that appears only where a signal does. Archivo
-for headings and interface, Source Serif 4 for reading.
+Dark, blue-hued ground (`#080c14`) with two signal colours that mean something:
+cyan is recovered signal, amber is raw measurement. Instrument Sans for interface
+and headings, Source Serif 4 for long-form reading, JetBrains Mono only for the
+spectrum's axis numbers.
 
-The home page opens on one dark banded panel — a readout screen, with the
-spectrum trace drawing itself once on load. Everything below returns to paper.
-That panel is the only loud element on the site; inner pages stay quiet so the
-writing carries them.
-
-Three reusable blocks, all built from the same 1px-gap grid on a rule-coloured
-background: `.proof` (four claims with evidence, home page), `.readout` (the
-numbers an article turns on), and `.practice` (label-and-description rows).
-Reuse these rather than inventing new ones.
-
-Dark mode follows the system setting.
+The home page opens on one interactive moment: a measured energy-loss spectrum
+that deconvolves itself into sharp peaks, with Measured / Recovered / Both views
+and a hover readout. It is a reference to the PhD work (spectral deconvolution)
+and the lens the writing uses. Everything else on the site stays quiet: no
+scroll-triggered fades, one hero entrance, hover states that answer the pointer.
+Reduced-motion users get the final state with no animation.

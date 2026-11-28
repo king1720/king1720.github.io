@@ -3,31 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What OpenAI&rsquo;s protein design results actually show &mdash; Shayan Mousavi</title>
-<meta name="description" content="OpenAI says GPT-6 models design proteins with general reasoning and code. The benchmarks are striking in both directions. What the report supports, what it doesn't, and what you can test yourself.">
+<title>What OpenAI&rsquo;s protein design results actually show: Shayan Mousavi</title>
+<meta name="description" content="OpenAI says GPT-6 models design proteins with general reasoning and code. The benchmarks are striking in both directions. What the report supports, what it doesn&rsquo;t, and what you can test yourself.">
+<link rel="canonical" href="https://shmouses.github.io/writing/openai-protein-design/">
+<meta name="theme-color" content="#080c14">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shayan Mousavi">
+<meta property="og:title" content="What OpenAI&rsquo;s protein design results actually show: Shayan Mousavi">
+<meta property="og:description" content="OpenAI says GPT-6 models design proteins with general reasoning and code. The benchmarks are striking in both directions. What the report supports, what it doesn&rsquo;t, and what you can test yourself.">
+<meta property="og:url" content="https://shmouses.github.io/writing/openai-protein-design/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=JetBrains+Mono:wght@500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"What OpenAI’s protein design results actually show","datePublished":"2026-11-27","author":{"@type":"Person","name":"Shayan Mousavi","url":"https://shmouses.github.io/"},"mainEntityOfPage":"https://shmouses.github.io/writing/openai-protein-design/"}
+</script>
 </head>
 <body>
-<div class="shell shell--read">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="topbar">
-    <a class="mark" href="/">SHAYAN MOUSAVI<span>.</span></a>
-    <nav>
-      <a href="/writing/" aria-current="page">Writing</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Shayan Mousavi, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="#0c121d" stroke="#2a3850" stroke-width="1.5"/><path d="M5 23h4.2c1.3 0 1.6-4 2.6-4s1.2 4 2.4 4h.6c1.4 0 1.7-15 3.2-15s1.8 15 3.2 15h.4c1 0 1.3-6 2.3-6s1.2 6 2.2 6H27" fill="none" stroke="#3ddbd9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Shayan Mousavi
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
       <a href="/work/">Work</a>
+      <a href="/writing/" aria-current="page">Writing</a>
       <a href="/about/">About</a>
+      <a class="nav-cta" href="/#contact">Get in touch</a>
     </nav>
-  </header>
-
-  <div class="article-head">
-    <h1>What OpenAI&rsquo;s protein design results actually show</h1>
-    <p class="meta">27 November 2026, 7 min read</p>
   </div>
+</header>
 
-  <article class="prose">
+<main id="main">
+  <div class="wrap">
+    <header class="article-head" data-enter>
+      <a class="back" href="/writing/"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>All writing</a>
+      <h1>What OpenAI&rsquo;s protein design results actually show</h1>
+      <p class="meta"><time datetime="2026-11-27">27 November 2026</time>, 7 min read</p>
+    </header>
+    <article class="prose">
 
     <p class="lede">OpenAI says its GPT-6 models can design proteins using general reasoning and code, with no specialised biology model doing the generating. The numbers are striking in both directions. Here is what the report supports, what it doesn&rsquo;t, and what you can test yourself this weekend.</p>
 
@@ -46,7 +70,7 @@
     <dl class="readout">
       <div><dt>Docking, PoseBusters</dt><dd>93%<span class="vs">DiffDock-L: 50%</span></dd></div>
       <div><dt>Motif scaffolding</dt><dd>43.7%<span class="vs">RFdiffusion: 27.8%</span></dd></div>
-      <div><dt>Fold from sequence, TM-score</dt><dd>0.38<span class="vs">ESMFold2: 0.93</span></dd></div>
+      <div class="lo"><dt>Fold from sequence, TM-score</dt><dd>0.38<span class="vs">ESMFold2: 0.93</span></dd></div>
       <div><dt>Lab hit rate, new binders</dt><dd>10.9%<span class="vs">35 of 322 designs</span></dd></div>
     </dl>
 
@@ -105,20 +129,25 @@
 
     <p>Either outcome teaches you more in an afternoon than another week of reading takes about it.</p>
 
-    <hr style="border:none;border-top:1px solid var(--rule);margin:3rem 0 1.5rem">
+    <hr>
 
-    <p class="meta">Source: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI, GPT-6 models demonstrate intrinsic protein design capabilities</a>. All figures and limitations quoted are from that report.</p>
+    <p class="source">Source: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI, GPT-6 models demonstrate intrinsic protein design capabilities</a>. All figures and limitations quoted are from that report.</p>
 
   </article>
+  </div>
+</main>
 
-  <footer>
-    <span><a href="/writing/">All writing</a></span>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>&copy; 2026 Shayan Mousavi, Toronto</p>
     <ul>
+      <li><a href="/work/">Work</a></li>
+      <li><a href="/writing/">Writing</a></li>
+      <li><a href="/about/">About</a></li>
       <li><a href="https://github.com/shmouses">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/shayanmousavi-ai">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/in/shayan-mousavi-ai">LinkedIn</a></li>
     </ul>
-  </footer>
-
-</div>
+  </div>
+</footer>
 </body>
 </html>

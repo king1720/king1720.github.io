@@ -3,71 +3,215 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work &mdash; Shayan Mousavi</title>
-<meta name="description" content="Open-source projects in agentic AI, active learning, and scientific machine learning.">
+<title>Work and repositories: Shayan Mousavi</title>
+<meta name="description" content="Systems and repositories by Shayan Mousavi, grouped by theme: agent harnesses, agentic retrieval, knowledge graphs, active learning, and scientific computer vision.">
+<link rel="canonical" href="https://shmouses.github.io/work/">
+<meta name="theme-color" content="#080c14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shayan Mousavi">
+<meta property="og:title" content="Work and repositories: Shayan Mousavi">
+<meta property="og:description" content="Agent harnesses, agentic retrieval, knowledge graphs, active learning and scientific computer vision.">
+<meta property="og:url" content="https://shmouses.github.io/work/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<div class="shell">
-  <header class="topbar">
-    <a class="mark" href="/">SHAYAN MOUSAVI<span>.</span></a>
-    <nav>
-      <a href="/writing/">Writing</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Shayan Mousavi, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="#0c121d" stroke="#2a3850" stroke-width="1.5"/><path d="M5 23h4.2c1.3 0 1.6-4 2.6-4s1.2 4 2.4 4h.6c1.4 0 1.7-15 3.2-15s1.8 15 3.2 15h.4c1 0 1.3-6 2.3-6s1.2 6 2.2 6H27" fill="none" stroke="#3ddbd9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Shayan Mousavi
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
       <a href="/work/" aria-current="page">Work</a>
+      <a href="/writing/">Writing</a>
       <a href="/about/">About</a>
+      <a class="nav-cta" href="/#contact">Get in touch</a>
     </nav>
-  </header>
-
-  <div class="article-head">
-    <h1>Work</h1>
-    <p class="lede">Systems I built or led, mostly where agents meet laboratory work.</p>
   </div>
+</header>
 
-  <section>
-    <div class="entries">
-      <a class="entry" href="https://github.com/shmouses/AutoMatOOr">
-        <h3 class="entry-title">AutoMatOOr</h3>
-        <span class="entry-date">NRC, 2025</span>
-        <p class="entry-sub">An agentic orchestrator that runs the design&ndash;make&ndash;test&ndash;analyze loop for automated laboratories. Built as product owner and lead developer inside the Digital Fabric programme.</p>
-      </a>
-      <a class="entry" href="https://github.com/sanakashgouli/SOKEGraph">
-        <h3 class="entry-title">SokeGraph</h3>
-        <span class="entry-date">NRC, 2025</span>
-        <p class="entry-sub">A framework that uses language models to build domain-specific knowledge graphs, so researchers can query by concept rather than keyword. Co-developed; won Best Invention of the Year at the 2025 Clean Energy Innovation Excellence Awards.</p>
-      </a>
-      <div class="entry">
-        <h3 class="entry-title">RE.Inform.ED</h3>
-        <span class="entry-date">NRC, 2025</span>
-        <p class="entry-sub">An agentic retrieval system that reads scientific literature and returns structured knowledge, built to remove the human bottleneck in evidence review. Not public.</p>
+<main id="main">
+  <div class="wrap">
+    <header class="page-head" data-enter>
+      <h1 class="display">Work and repositories</h1>
+      <p class="lead">Grouped by what each piece is for. Agent harnesses and loops come first, because that is where my work is heading; the research code below them is what taught me which loops are worth building.</p>
+    </header>
+
+    <section class="theme" aria-labelledby="t-harness">
+      <div class="theme-head">
+        <div>
+          <h2 class="h3" id="t-harness">Agent harnesses and loop engineering</h2>
+          <p>Rigs for putting agents to work on a team&rsquo;s own material, with the review gates that make the output usable.</p>
+        </div>
+        <div class="repos">
+          <a class="repo" href="https://github.com/shmouses/scrumscribe">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>scrumscribe</span>
+            <p>A human-in-the-loop Claude Code harness that turns Product Owner conversations into scoped, testable Jira tickets. Nothing is written until a person approves it.</p>
+            <span class="repo-meta"><span class="lang">Python</span><span>Claude Code plugin</span></span>
+          </a>
+          <div class="repo">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>AutoMatOOr-Agent</span>
+            <p>The agent layer over the autonomous-laboratory orchestrator: planning, tool calls to instruments, and recovery when a run fails.</p>
+            <span class="repo-meta"><span>Private repository</span></span>
+          </div>
+          <!-- Add the Claude Code harness repositories here as Shayan names them. -->
+        </div>
       </div>
-      <a class="entry" href="https://github.com/shmouses/HITL_Adaptive_Active_Learning_Lithium">
-        <h3 class="entry-title">Human-in-the-loop active learning for lithium refining</h3>
-        <span class="entry-date">NRCan, 2024</span>
-        <p class="entry-sub">Bayesian active learning with expert feedback folded into the model. Raised efficiency 20% in a high-throughput lithium refinement process now running in an industry partner&rsquo;s operations.</p>
-      </a>
-      <a class="entry" href="https://github.com/shmouses/EELSpecNet">
-        <h3 class="entry-title">EELSpecNet</h3>
-        <span class="entry-date">McMaster, 2022</span>
-        <p class="entry-sub">A skip-connected U-shaped convolutional network for pixel-wise spectral deconvolution and hyperspectral image reconstruction in electron energy loss spectroscopy.</p>
-      </a>
-      <a class="entry" href="https://github.com/shmouses/SPDFEM">
-        <h3 class="entry-title">SPDFEM</h3>
-        <span class="entry-date">McMaster, 2022</span>
-        <p class="entry-sub">A Python finite element calculator for computing and visualising dynamic electromagnetic fields in three dimensions.</p>
-      </a>
-    </div>
-  </section>
-  <footer>
-    <span>Shayan Mousavi &mdash; Toronto</span>
-    <ul>
-      <li><a href="https://github.com/shmouses">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/shayanmousavi-ai">LinkedIn</a></li>
-    </ul>
-  </footer>
+    </section>
 
-</div>
+    <section class="theme" aria-labelledby="t-agentic">
+      <div class="theme-head">
+        <div>
+          <h2 class="h3" id="t-agentic">Agentic systems and retrieval</h2>
+          <p>Orchestrators and retrieval pipelines over scientific literature and laboratory hardware.</p>
+        </div>
+        <div class="repos">
+          <a class="repo" href="https://github.com/shmouses/AutoMatOOr">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>AutoMatOOr</span>
+            <p>Automated Materials Optimization Orchestrator. Runs the design, make, test, analyze loop against laboratory hardware inside the NRC Digital Fabric.</p>
+            <span class="repo-meta"><span>NRC, 2025</span><span>Product owner, lead developer</span></span>
+          </a>
+          <div class="repo">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>RE.Inform.ED</span>
+            <p>Agentic RAG that reads scientific literature and returns structured knowledge, built to remove the human bottleneck in evidence review.</p>
+            <span class="repo-meta"><span>NRC, 2025</span><span>Private repository</span></span>
+          </div>
+          <a class="repo" href="https://github.com/shmouses/KnowledgeAtlas">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>KnowledgeAtlas</span>
+            <p>Tooling for navigating research literature as a connected map instead of a list of search results.</p>
+            <span class="repo-meta"><span class="lang">Python</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="theme" aria-labelledby="t-kg">
+      <div class="theme-head">
+        <div>
+          <h2 class="h3" id="t-kg">Knowledge graphs</h2>
+          <p>Language models that build the graph, so researchers can query by concept.</p>
+        </div>
+        <div class="repos">
+          <div class="repo">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.3l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>SokeGraph</span>
+            <p>A framework that uses language models to build domain-specific knowledge graphs, so researchers query by concept instead of keyword. Co-developed. Best Invention of the Year at the 2025 Clean Energy Innovation Excellence Awards.</p>
+            <span class="repo-meta"><span>NRC, 2025</span><span>Award</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="theme" aria-labelledby="t-al">
+      <div class="theme-head">
+        <div>
+          <h2 class="h3" id="t-al">Active learning and optimisation</h2>
+          <p>Bayesian methods for experimental spaces too sparse or too expensive to search by brute force.</p>
+        </div>
+        <div class="repos">
+          <a class="repo" href="https://github.com/shmouses/HITL_Adaptive_Active_Learning_Lithium">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>HITL_Adaptive_Active_Learning_Lithium</span>
+            <p>Human-AI adaptive active learning for continuous lithium carbonate crystallization. Raised process efficiency 20%; now running in an industry partner&rsquo;s operations.</p>
+            <span class="repo-meta"><span class="lang">Jupyter</span><span>NRCan, 2024</span></span>
+          </a>
+          <a class="repo" href="https://github.com/shmouses/AI-enabled-HTE-Li-Production">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>AI-enabled-HTE-Li-Production</span>
+            <p>Active learning over high-throughput experiments for lithium carbonate production with integrated CO&#8322; capture.</p>
+            <span class="repo-meta"><span class="lang">Jupyter</span></span>
+          </a>
+          <div class="repo">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>MOF_Optimizer</span>
+            <p>Optimisation over metal-organic framework design spaces.</p>
+            <span class="repo-meta"><span>Private repository</span></span>
+          </div>
+          <div class="repo">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>WGC_DOE</span>
+            <p>Design-of-experiments workflows for process optimisation.</p>
+            <span class="repo-meta"><span>Private repository</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="theme" aria-labelledby="t-vision">
+      <div class="theme-head">
+        <div>
+          <h2 class="h3" id="t-vision">Scientific vision and spectroscopy</h2>
+          <p>The PhD work: separating real signal from the artefacts of how it was measured.</p>
+        </div>
+        <div class="repos">
+          <a class="repo" href="https://github.com/shmouses/EELSpecNet">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>EELSpecNet</span>
+            <p>Deep learning for EELS signal deconvolution, with alignment-invariant processing and pixel-wise hyperspectral reconstruction. Published in Scientific Reports.</p>
+            <span class="repo-meta"><span class="lang">Jupyter</span><span>McMaster, 2022</span></span>
+          </a>
+          <a class="repo" href="https://github.com/shmouses/SPDFEM">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>SPDFEM</span>
+            <p>Simulation of photonic devices with the finite element method: a Python framework for computing and visualising dynamic electromagnetic fields in 3D.</p>
+            <span class="repo-meta"><span class="lang">Jupyter</span><span>McMaster, 2022</span></span>
+          </a>
+          <div class="repo">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>insitu_image_analysis</span>
+            <p>Image and signal analysis for in-situ microscopy experiments.</p>
+            <span class="repo-meta"><span>Private repository</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="theme" aria-labelledby="t-teach">
+      <div class="theme-head">
+        <div>
+          <h2 class="h3" id="t-teach">Teaching and field notes</h2>
+          <p>Workshops for scientists, and reading the field&rsquo;s conferences as data.</p>
+        </div>
+        <div class="repos">
+          <a class="repo" href="https://github.com/shmouses/GCMAC-2025-AC-Workshop">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>GCMAC-2025-AC-Workshop</span>
+            <p>Materials for an accelerated-discovery workshop at GCMAC 2025.</p>
+            <span class="repo-meta"><span class="lang">Jupyter</span></span>
+          </a>
+          <a class="repo" href="https://github.com/shmouses/git_software_dev_workshop">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>git_software_dev_workshop</span>
+            <p>Teaching scientists version control and everyday software practice.</p>
+            <span class="repo-meta"><span class="lang">Python</span></span>
+          </a>
+          <a class="repo" href="https://github.com/shmouses/NeurIPS2024AITrends">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>NeurIPS2024AITrends</span>
+            <p>Topic analysis of the NeurIPS 2024 programme: which research directions grew, and which faded.</p>
+            <span class="repo-meta"><span class="lang">Jupyter</span></span>
+          </a>
+          <a class="repo" href="https://github.com/shmouses/AccelerateConference2025Trends">
+            <span class="repo-name"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>AccelerateConference2025Trends</span>
+            <p>The same analysis for the Accelerate 2025 self-driving-labs conference.</p>
+            <span class="repo-meta"><span>Notebooks</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>&copy; 2026 Shayan Mousavi, Toronto</p>
+    <ul>
+      <li><a href="/work/">Work</a></li>
+      <li><a href="/writing/">Writing</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="https://github.com/shmouses">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/shayan-mousavi-ai">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
 </body>
 </html>

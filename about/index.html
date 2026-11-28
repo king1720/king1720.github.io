@@ -3,51 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About &mdash; Shayan Mousavi</title>
-<meta name="description" content="Shayan Mousavi — AI engineering lead at Sanofi, PhD in materials science from McMaster.">
+<title>About: Shayan Mousavi</title>
+<meta name="description" content="Shayan Mousavi leads AI engineering for agentic products at Sanofi in Toronto. Before that, AI program technical lead at the National Research Council Canada, and a PhD in applied AI from McMaster.">
+<link rel="canonical" href="https://shmouses.github.io/about/">
+<meta name="theme-color" content="#080c14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shayan Mousavi">
+<meta property="og:title" content="About: Shayan Mousavi">
+<meta property="og:description" content="Shayan Mousavi leads AI engineering for agentic products at Sanofi in Toronto. Before that, AI program technical lead at the National Research Council Canada, and a PhD in applied AI from McMaster.">
+<meta property="og:url" content="https://shmouses.github.io/about/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=JetBrains+Mono:wght@500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<div class="shell shell--read">
-  <header class="topbar">
-    <a class="mark" href="/">SHAYAN MOUSAVI<span>.</span></a>
-    <nav>
-      <a href="/writing/">Writing</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Shayan Mousavi, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="#0c121d" stroke="#2a3850" stroke-width="1.5"/><path d="M5 23h4.2c1.3 0 1.6-4 2.6-4s1.2 4 2.4 4h.6c1.4 0 1.7-15 3.2-15s1.8 15 3.2 15h.4c1 0 1.3-6 2.3-6s1.2 6 2.2 6H27" fill="none" stroke="#3ddbd9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Shayan Mousavi
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
       <a href="/work/">Work</a>
+      <a href="/writing/">Writing</a>
       <a href="/about/" aria-current="page">About</a>
+      <a class="nav-cta" href="/#contact">Get in touch</a>
     </nav>
-  </header>
-
-  <div class="article-head">
-    <h1>About</h1>
   </div>
+</header>
 
-  <article class="prose">
-    <p class="lede">I am the AI engineering tech lead for agentic products at Sanofi in Toronto, where I lead a team of engineers taking multi-agent systems from proof of concept into regulated production.</p>
+<main id="main">
+  <div class="wrap">
+    <header class="page-head" data-enter>
+      <h1 class="display">About</h1>
+      <p class="lead">I build the part of scientific AI that has to keep working after the demo: the architecture, the infrastructure and the controls around the model.</p>
+    </header>
 
-    <p>The work spans three things that are usually three different jobs. Agentic architecture and retrieval: orchestrator-and-specialist workflows over scientific literature, using hybrid search, vector databases and domain ontologies. Infrastructure: the AWS foundation, Terraform, and the CI pipelines that make large language models deployable and GxP-compliant. And governance: grounding checks, drift detection, latency budgets and end-to-end tracing &mdash; the safety nets that make an autonomous agent trustworthy enough to ship.</p>
+    <div class="about-grid">
+      <div class="body">
+        <h2>Now</h2>
+        <p>I am the technical lead for agentic AI products at Sanofi in Toronto. My team takes multi-agent systems for CMC and drug discovery from proof of concept into regulated production.</p>
+        <p>The work spans three things that are usually three different jobs. Agentic architecture and retrieval: orchestrator-and-specialist workflows over scientific literature and experimental data, using hybrid search, vector and graph databases, and domain ontologies. Infrastructure: the AWS foundation in Terraform, and the CI pipelines that make large language models deployable and GxP-compliant. And governance: grounding checks, drift detection, latency budgets and end-to-end tracing, which are what make an autonomous agent safe enough to ship.</p>
+        <p>Very little of that is model work. The hard part is reliability.</p>
 
-    <p>Very little of that is model work. The hard part is reliability.</p>
+        <h2>Before</h2>
+        <p>At the National Research Council Canada I was program technical lead in AI. I set technical direction for the Materials for Clean Fuels programme and architected the Digital Fabric, an ecosystem connecting autonomous AI systems to laboratory hardware. I was product owner and lead developer on AutoMatOOr and RE.Inform.ED, and co-developed SokeGraph, which won Best Invention of the Year at the 2025 Clean Energy Innovation Excellence Awards.</p>
+        <p>At Natural Resources Canada I built Bayesian active learning systems with a human in the loop for mineral processing, including a lithium refinement workflow that gained 20% in efficiency and now runs in an industry partner&rsquo;s operations.</p>
 
-    <p>Before Sanofi I was program technical lead in AI at the National Research Council Canada, setting technical direction for the Materials for Clean Fuels programme and architecting the Digital Fabric &mdash; an ecosystem connecting autonomous AI systems to laboratory hardware. I was product owner and lead developer on AutoMatOOr and RE.Inform.ED, and co-developed SokeGraph, which won Best Invention of the Year at the 2025 Clean Energy Innovation Excellence Awards.</p>
+        <h2>Training</h2>
+        <p>My PhD is from McMaster University, in applied AI for computational materials science, supervised by Gianluigi Botton. I built computer vision and deconvolution methods for electron spectroscopy and hyperspectral imaging. That work was about separating real signal from the artefacts of how it was measured, and it is still how I read a benchmark claim.</p>
 
-    <p>Before that, at Natural Resources Canada, I built Bayesian active learning systems with a human in the loop for mineral processing, including a lithium refinement workflow that gained 20% in efficiency and is now running in an industry partner&rsquo;s operations.</p>
+        <h2>Get in touch</h2>
+        <p>If you are working on autonomous agents, AI observability, or machine learning infrastructure for scientific discovery, <a class="link" href="https://www.linkedin.com/in/shayan-mousavi-ai">LinkedIn</a> is the fastest way to reach me. Code is on <a class="link" href="https://github.com/shmouses">GitHub</a>.</p>
+      </div>
 
-    <p>My PhD is from McMaster University, in applied AI for computational materials science, supervised by Gianluigi Botton. I built computer vision and deconvolution methods for electron spectroscopy and hyperspectral imaging &mdash; work that was fundamentally about separating real signal from the artefacts of how it was measured. That habit is why I read benchmark claims the way I do, and it shows up in most of what I write here.</p>
+      <ul class="cv" aria-label="Career">
+        <li><b>Sanofi</b><span>Technical Lead, AI products</span><em>Toronto</em></li>
+        <li><b>National Research Council Canada</b><span>Program Technical Lead, AI</span><em>Materials for Clean Fuels, Digital Fabric</em></li>
+        <li><b>Natural Resources Canada</b><span>Machine learning for mineral processing</span><em>Human-in-the-loop active learning</em></li>
+        <li><b>McMaster University</b><span>PhD, applied AI for materials science</span><em>Electron spectroscopy and hyperspectral imaging</em></li>
+      </ul>
+    </div>
+  </div>
+</main>
 
-    <p>If you are working on autonomous agents, AI observability, or machine learning infrastructure for scientific discovery, <a href="https://www.linkedin.com/in/shayanmousavi-ai">LinkedIn</a> is the fastest way to reach me.</p>
-  </article>
-  <footer>
-    <span>Shayan Mousavi &mdash; Toronto</span>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>&copy; 2026 Shayan Mousavi, Toronto</p>
     <ul>
+      <li><a href="/work/">Work</a></li>
+      <li><a href="/writing/">Writing</a></li>
+      <li><a href="/about/">About</a></li>
       <li><a href="https://github.com/shmouses">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/shayanmousavi-ai">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/in/shayan-mousavi-ai">LinkedIn</a></li>
     </ul>
-  </footer>
-
-</div>
+  </div>
+</footer>
 </body>
 </html>
