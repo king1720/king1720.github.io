@@ -26,3 +26,45 @@
   });
   window.matchMedia("(min-width: 801px)").addEventListener("change", function (m) { if (m.matches) setOpen(false); });
 })();
+
+/* Harness dashboard filters: stage buttons and status chips. Without JS every card shows. */
+(function () {
+  "use strict";
+  var root = document.querySelector("[data-filter-root]");
+  if (!root) return;
+  var cards = root.querySelectorAll(".hcard");
+  var stages = root.querySelectorAll("[data-filter-stage]");
+  var chips = root.querySelectorAll("[data-filter-status]");
+  var countEl = root.querySelector("[data-filter-count]");
+  var reset = root.querySelector("[data-filter-reset]");
+  var state = { stage: null, status: "all" };
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+
+  function apply() {
+    var shown = 0;
+    each(cards, function (c) {
+      var ok = (!state.stage || c.getAttribute("data-stage") === state.stage) &&
+               (state.status === "all" || c.getAttribute("data-status") === state.status);
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    each(stages, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-filter-stage") === state.stage)); });
+    each(chips, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-filter-status") === state.status)); });
+    countEl.textContent = String(shown);
+    var noun = root.querySelector("[data-filter-noun]");
+    if (noun) noun.textContent = shown === 1 ? "harness" : "harnesses";
+    reset.hidden = !(state.stage || state.status !== "all");
+  }
+
+  each(stages, function (b) {
+    b.addEventListener("click", function () {
+      var id = b.getAttribute("data-filter-stage");
+      state.stage = state.stage === id ? null : id;
+      apply();
+    });
+  });
+  each(chips, function (b) {
+    b.addEventListener("click", function () { state.status = b.getAttribute("data-filter-status"); apply(); });
+  });
+  reset.addEventListener("click", function () { state.stage = null; state.status = "all"; apply(); });
+})();

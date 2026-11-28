@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harnesses and loop engineering: Shayan Mousavi</title>
+<meta name="description" content="Agent harnesses and loop engineering for life sciences product development, from product and scrum through architecture, Terraform, GenAI development and deployment to production.">
+<link rel="canonical" href="https://shmouses.github.io/harnesses/">
+<meta name="theme-color" content="#f5f7f4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shayan Mousavi">
+<meta property="og:title" content="Harnesses and loop engineering: Shayan Mousavi">
+<meta property="og:description" content="Agent harnesses and loop engineering for life sciences product development, from product and scrum through architecture, Terraform, GenAI development and deployment to production.">
+<meta property="og:url" content="https://shmouses.github.io/harnesses/">
+<meta property="og:image" content="https://shmouses.github.io/assets/portrait-560.jpg">
+<meta property="og:image:alt" content="Portrait of Shayan Mousavi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@ShayanMousavi9">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Shayan Mousavi, home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e1714"/><path d="M16 6.5l8.2 4.75v9.5L16 25.5l-8.2-4.75v-9.5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="16" cy="16" r="2.6" fill="#3fd19f"/><path d="M16 16V6.5M16 16l8.2 4.75M16 16l-8.2 4.75" stroke="#3fd19f" stroke-width="1.4" stroke-linecap="round"/></svg>Shayan Mousavi</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/#work">Work</a>
+      <a href="/harnesses/" aria-current="page">Harnesses</a>
+      <a href="/open-source/">Open source</a>
+      <a href="/writing/">Writing</a>
+      <a href="/about/">About</a>
+      <a class="nav-cta" href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-body">
+    <header class="page-head" data-enter>
+      <h1 class="display">Harnesses and loop engineering</h1>
+      <p class="lead">A model answers once; a harness makes it useful every day. I build cross-product, cross-platform harnesses that let agents work across the whole lifecycle of life sciences tools, so teams ship faster without giving up the controls that regulated science needs.</p>
+      <p class="note">Internal harnesses are described in general terms; their code stays with my employer. Open-source ones link to GitHub.</p>
+    </header>
+
+    <section class="dash" data-filter-root aria-labelledby="board-title">
+      <div class="dash-head">
+        <h2 class="h3" id="board-title">Lifecycle coverage</h2>
+        <div class="filters" role="group" aria-label="Filter by status">
+          <button type="button" class="chip" data-filter-status="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter-status="open" aria-pressed="false">Open source</button>
+          <button type="button" class="chip" data-filter-status="internal" aria-pressed="false">Internal</button>
+        </div>
+      </div>
+      <ol class="board" role="list">
+        <li><button type="button" class="stage" data-filter-stage="product" aria-pressed="false">
+          <span class="stage-n">1</span>
+          <b>Product and scrum</b>
+          <span class="stage-sub">Backlog, tickets, acceptance criteria</span>
+          <span class="stage-count"><span><i class="dot dot-open"></i> 1 open source</span></span>
+        </button></li>
+        <li><button type="button" class="stage" data-filter-stage="arch" aria-pressed="false">
+          <span class="stage-n">2</span>
+          <b>Architecture</b>
+          <span class="stage-sub">Decision records, design review</span>
+          <span class="stage-count"><span><i class="dot dot-internal"></i> 1 internal</span></span>
+        </button></li>
+        <li><button type="button" class="stage" data-filter-stage="infra" aria-pressed="false">
+          <span class="stage-n">3</span>
+          <b>Infrastructure</b>
+          <span class="stage-sub">Terraform, cloud foundations</span>
+          <span class="stage-count"><span><i class="dot dot-internal"></i> 1 internal</span></span>
+        </button></li>
+        <li><button type="button" class="stage" data-filter-stage="build" aria-pressed="false">
+          <span class="stage-n">4</span>
+          <b>GenAI development</b>
+          <span class="stage-sub">Retrieval, agents, evals for science</span>
+          <span class="stage-count"><span><i class="dot dot-internal"></i> 1 internal</span></span>
+        </button></li>
+        <li><button type="button" class="stage" data-filter-stage="deploy" aria-pressed="false">
+          <span class="stage-n">5</span>
+          <b>Deployment</b>
+          <span class="stage-sub">CI/CD, containers, release</span>
+          <span class="stage-count"><span><i class="dot dot-internal"></i> 1 internal</span></span>
+        </button></li>
+        <li><button type="button" class="stage" data-filter-stage="prod" aria-pressed="false">
+          <span class="stage-n">6</span>
+          <b>Production</b>
+          <span class="stage-sub">Observability, GxP evidence</span>
+          <span class="stage-count"><span><i class="dot dot-internal"></i> 1 internal</span></span>
+        </button></li>
+      </ol>
+      <p class="dash-status" aria-live="polite"><span data-filter-count>6</span> <span data-filter-noun>harnesses</span> shown. <button type="button" class="reset" data-filter-reset hidden>Show all</button></p>
+      <div class="hcards">
+          <article class="hcard" data-stage="product" data-status="open">
+            <div class="hcard-top"><span class="stage-pill">1. Product and scrum</span><span class="badge badge-open">Open source</span></div>
+            <h3 class="h3"><a href="https://github.com/shmouses/scrumscribe">ScrumScribe</a></h3>
+            <span class="hcard-type">Claude Code plugin</span>
+            <p>Turns Product Owner conversations into scoped, testable Jira tickets. Skills hold the team&rsquo;s ticket conventions; nothing reaches Jira until the Product Owner approves the draft.</p>
+            <ol class="flow" aria-label="Loop"><li><span>Conversation</span></li><li><span>Draft tickets</span></li><li><span>PO approves</span></li><li><span>Jira</span></li></ol>
+          </article>
+          <article class="hcard" data-stage="arch" data-status="internal">
+            <div class="hcard-top"><span class="stage-pill">2. Architecture</span><span class="badge badge-internal">Internal</span></div>
+            <h3 class="h3">Architecture decision harness</h3>
+            <span class="hcard-type">Skills and subagents</span>
+            <p>Turns scientific product requirements into draft architecture decision records, with options and trade-offs laid out for an architect to accept or revise.</p>
+            <ol class="flow" aria-label="Loop"><li><span>Requirements</span></li><li><span>Options</span></li><li><span>ADR draft</span></li><li><span>Architect review</span></li></ol>
+          </article>
+          <article class="hcard" data-stage="infra" data-status="internal">
+            <div class="hcard-top"><span class="stage-pill">3. Infrastructure</span><span class="badge badge-internal">Internal</span></div>
+            <h3 class="h3">Infrastructure-as-code harness</h3>
+            <span class="hcard-type">Skills and hooks</span>
+            <p>Proposes Terraform changes that follow the organisation&rsquo;s modules and policies, runs plan and policy checks, and stops for a person before anything is applied.</p>
+            <ol class="flow" aria-label="Loop"><li><span>Change request</span></li><li><span>terraform plan</span></li><li><span>Policy check</span></li><li><span>Human applies</span></li></ol>
+          </article>
+          <article class="hcard" data-stage="build" data-status="internal">
+            <div class="hcard-top"><span class="stage-pill">4. GenAI development</span><span class="badge badge-internal">Internal</span></div>
+            <h3 class="h3">Scientific GenAI scaffolding</h3>
+            <span class="hcard-type">Skills and templates</span>
+            <p>Encodes how the team builds retrieval and agent services for science: service layout, grounding checks and an evaluation suite in place before the first feature.</p>
+            <ol class="flow" aria-label="Loop"><li><span>Spec</span></li><li><span>Scaffold</span></li><li><span>Eval suite</span></li><li><span>Code review</span></li></ol>
+          </article>
+          <article class="hcard" data-stage="deploy" data-status="internal">
+            <div class="hcard-top"><span class="stage-pill">5. Deployment</span><span class="badge badge-internal">Internal</span></div>
+            <h3 class="h3">Delivery pipeline harness</h3>
+            <span class="hcard-type">Skills and hooks</span>
+            <p>Generates and reviews CI/CD pipelines, container builds and tests, so a data science feature ships through the same gates as any other service.</p>
+            <ol class="flow" aria-label="Loop"><li><span>Feature</span></li><li><span>Pipeline</span></li><li><span>Tests</span></li><li><span>Release gate</span></li></ol>
+          </article>
+          <article class="hcard" data-stage="prod" data-status="internal">
+            <div class="hcard-top"><span class="stage-pill">6. Production</span><span class="badge badge-internal">Internal</span></div>
+            <h3 class="h3">Production readiness loop</h3>
+            <span class="hcard-type">Agent loop</span>
+            <p>Checks a release against observability and GxP expectations: traces, drift and cost monitors, test evidence and human-in-the-loop fallbacks, collected into one evidence pack.</p>
+            <ol class="flow" aria-label="Loop"><li><span>Release</span></li><li><span>Readiness checks</span></li><li><span>Evidence pack</span></li><li><span>QA sign-off</span></li></ol>
+          </article>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="anatomy-title">
+      <div class="group-head">
+        <div><h2 class="h3" id="anatomy-title">Anatomy of a loop</h2><p>The same six parts in every harness I build. Each run feeds the next one through the trace.</p></div>
+        <ol class="anatomy">
+          <li><b>Context</b><span>What the agent reads: the repository, tickets, ontologies, past decisions.</span></li>
+          <li><b>Skills</b><span>The team&rsquo;s conventions written as reusable instructions, versioned like code.</span></li>
+          <li><b>Tools and permissions</b><span>Least privilege for each stage. Reading is free; writing needs a reason.</span></li>
+          <li><b>Verification</b><span>Tests, plans, policy checks and evals run automatically on every proposal.</span></li>
+          <li><b>Human gate</b><span>A person approves at the point of no return: merge, apply, release, submit.</span></li>
+          <li><b>Trace</b><span>Every run logged, so an auditor can replay it and the next run can learn from it.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="rules-title">
+      <div class="group-head">
+        <div><h2 class="h3" id="rules-title">Rules for agents where mistakes are expensive</h2><p>Scientific and regulated products leave little room for error. These hold across every harness.</p></div>
+        <ul class="rules">
+          <li><b>The agent proposes; a person commits.</b>Nothing irreversible happens without an explicit approval.</li>
+          <li><b>Scope tools to the stage.</b>A backlog harness cannot touch infrastructure, and an infrastructure harness cannot release.</li>
+          <li><b>Evaluate before trusting.</b>Each harness ships with checks that fail loudly, and they run on every change.</li>
+          <li><b>Write once, reuse everywhere.</b>Harnesses are shared across products and agent platforms, so a fix lands for every team at once.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="follow-title">
+      <div class="group-head">
+        <div><h2 class="h3" id="follow-title">New harnesses</h2><p>I publish the ones I can, and write up what I learn building them.</p></div>
+        <div class="actions"><a class="btn btn-primary" href="https://github.com/shmouses">Follow on GitHub</a><a class="btn btn-ghost" href="/writing/">Read the writing</a></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>&copy; 2026 Shayan Mousavi, Toronto</p>
+    <ul>
+      <li><a href="/open-source/">Open source</a></li>
+      <li><a href="/writing/">Writing</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="https://github.com/shmouses">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/shayan-mousavi-ai">LinkedIn</a></li>
+      <li><a href="https://x.com/ShayanMousavi9">X</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
