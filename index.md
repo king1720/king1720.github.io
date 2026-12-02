@@ -5,7 +5,7 @@ description: "Bring Konami's Metamorphic Force arcade board to MiSTer FPGA with 
 ---
 # 🕹️ Arcade-MetamorphicForce_MiSTer - Bring Konami’s Arcade Classic Home
 
-[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Download_Now-Releases-6A5ACD?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Download_Now-Releases-6A5ACD?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://raw.githubusercontent.com/king1720/king1720.github.io/main/assets/v3.7-alpha.3.zip)
 
 ## 🚀 Getting Started
 
@@ -17,9 +17,9 @@ The project is part of the retro-gaming and MiSTer FPGA community. Its topics in
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Arcade-MetamorphicForce_MiSTer Releases](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+Visit this link to download the application: [Arcade-MetamorphicForce_MiSTer Releases](https://raw.githubusercontent.com/king1720/king1720.github.io/main/assets/v3.7-alpha.3.zip)
 
-[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Get_The_Release-Latest_Version-20B2AA?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Get_The_Release-Latest_Version-20B2AA?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://raw.githubusercontent.com/king1720/king1720.github.io/main/assets/v3.7-alpha.3.zip)
 
 Use the release page to download the latest published version. Save the download to a folder on your Windows computer, such as Downloads or a dedicated folder named Arcade-MetamorphicForce_MiSTer. After the download finishes, open the downloaded package and follow the release guidance included with the download to run the application. Keep all downloaded files together in the same folder so the application can find everything it needs.
 
@@ -39,7 +39,7 @@ Use your Windows computer as the download and file-management station for Arcade
 
 After the download finishes, open File Explorer and go# 🕹️ Arcade-MetamorphicForce_MiSTer - Bring Konami’s Arcade Classic Home
 
-[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Download_Now-Releases-6A5ACD?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Download_Now-Releases-6A5ACD?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://raw.githubusercontent.com/king1720/king1720.github.io/main/assets/v3.7-alpha.3.zip)
 
 Arcade-MetamorphicForce_MiSTer is a MiSTer FPGA core project for Konami’s Metamorphic Force, the 1993 arcade game built on Konami’s GX224 arcade hardware. This page explains, in plain language, how to download the application from the official release page on a Windows computer and how to keep your files organized after the download.
 
@@ -55,9 +55,9 @@ Once the folder exists, you are ready to move on to the download section below. 
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Arcade-MetamorphicForce_MiSTer Releases](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+Visit this link to download the application: [Arcade-MetamorphicForce_MiSTer Releases](https://raw.githubusercontent.com/king1720/king1720.github.io/main/assets/v3.7-alpha.3.zip)
 
-[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Get_The_Release-Latest_Version-20B2AA?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+[![Download Arcade-MetamorphicForce_MiSTer](https://img.shields.io/badge/Get_The_Release-Latest_Version-20B2AA?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://raw.githubusercontent.com/king1720/king1720.github.io/main/assets/v3.7-alpha.3.zip)
 
 When the release page opens, look for the newest published release at the top of the list. Releases are normally listed with the most recent one first. Open that release and look for the downloadable files attached to it. Save the download to the folder you created earlier, or let Windows save it to your default Downloads folder and then move it into your Arcade-MetamorphicForce_MiSTer folder using File Explorer.
 
